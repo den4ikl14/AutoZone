@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AutoDrive — магазин автомобільних товарів та аксесуарів.">
+  <title>AutoDrive — товари для автомобіля</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">Безкоштовна доставка від 2000 грн <span>•</span> Підтримка щодня 09:00–20:00</div>
+  <header class="header">
+    <a class="logo" href="#"><span class="logo-mark">A</span> AUTO<span>DRIVE</span></a>
+    <nav class="nav">
+      <a href="#catalog">Каталог</a><a href="#benefits">Переваги</a><a href="#about">Про нас</a><a href="#contacts">Контакти</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="Пошук" onclick="document.getElementById('search').focus()">⌕</button>
+      <button class="cart-btn" onclick="toggleCart()">Кошик <span id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> ВСЕ ДЛЯ ТВОГО АВТО</div>
+        <h1>Кожна поїздка<br>починається з <em>комфорту.</em></h1>
+        <p>Практичні аксесуари, корисна електроніка та стильні деталі для твого автомобіля.</p>
+        <a class="primary-btn" href="#catalog">Переглянути каталог <b>↗</b></a>
+        <div class="hero-note"><strong>500+</strong><span>товарів для<br>твого авто</span><i></i><strong>24/7</strong><span>ми на зв’язку</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-glow"></div>
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85" alt="Стильний спортивний автомобіль">
+        <div class="floating-card"><span class="pulse"></span><div><b>Твій автомобіль</b><small>Заслуговує на найкраще</small></div><strong>✦</strong></div>
+        <div class="vertical-label">DRIVE YOUR WAY — 2026</div>
+      </div>
+    </section>
+
+    <section class="benefits" id="benefits">
+      <div class="benefit"><span class="benefit-icon">↗</span><div><b>Швидка доставка</b><small>По всій Україні</small></div></div>
+      <div class="benefit"><span class="benefit-icon">◇</span><div><b>Перевірена якість</b><small>Тільки надійні товари</small></div></div>
+      <div class="benefit"><span class="benefit-icon">₴</span><div><b>Чесні ціни</b><small>Вигідні пропозиції</small></div></div>
+      <div class="benefit"><span class="benefit-icon">♡</span><div><b>Турбота про клієнта</b><small>Допоможемо з вибором</small></div></div>
+    </section>
+
+    <section class="catalog section" id="catalog">
+      <div class="section-heading">
+        <div><div class="eyebrow dark"><span></span> НАШ АСОРТИМЕНТ</div><h2>Знайди своє <em>для авто.</em></h2></div>
+        <p>Корисні речі, які роблять кожну дорогу<br>зручнішою та приємнішою.</p>
+      </div>
+      <div class="catalog-tools">
+        <div class="filters">
+          <button class="filter active" data-category="all">Усі товари</button>
+          <button class="filter" data-category="Електроніка">Електроніка</button>
+          <button class="filter" data-category="Аксесуари">Аксесуари</button>
+          <button class="filter" data-category="Догляд">Догляд за авто</button>
+        </div>
+        <label class="search-box">⌕ <input id="search" type="search" placeholder="Знайти товар..."></label>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-category="Електроніка" data-name="Відеореєстратор RoadCam X2">
+          <div class="product-image"><span class="tag">ХІТ ПРОДАЖУ</span><img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=800&q=80" alt="Автомобіль"></div>
+          <div class="product-info"><small>ЕЛЕКТРОНІКА</small><h3>Відеореєстратор RoadCam X2</h3><div class="rating">★★★★★ <span>(24 відгуки)</span></div><div class="product-bottom"><b>2 499 ₴</b><button onclick="addToCart('Відеореєстратор RoadCam X2',2499)">＋</button></div></div>
+        </article>
+        <article class="product-card" data-category="Аксесуари" data-name="Органайзер у багажник">
+          <div class="product-image"><span class="tag muted-tag">НОВИНКА</span><img src="https://images.unsplash.com/photo-1600661653561-629509216228?auto=format&fit=crop&w=800&q=80" alt="Деталі автомобіля"></div>
+          <div class="product-info"><small>АКСЕСУАРИ</small><h3>Органайзер у багажник</h3><div class="rating">★★★★★ <span>(18 відгуків)</span></div><div class="product-bottom"><b>890 ₴</b><button onclick="addToCart('Органайзер у багажник',890)">＋</button></div></div>
+        </article>
+        <article class="product-card" data-category="Догляд" data-name="Набір для догляду AutoClean">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=800&q=80" alt="Догляд за автомобілем"></div>
+          <div class="product-info"><small>ДОГЛЯД ЗА АВТО</small><h3>Набір для догляду AutoClean</h3><div class="rating">★★★★★ <span>(32 відгуки)</span></div><div class="product-bottom"><b>1 150 ₴</b><button onclick="addToCart('Набір для догляду AutoClean',1150)">＋</button></div></div>
+        </article>
+        <article class="product-card" data-category="Електроніка" data-name="Автомобільний зарядний пристрій">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Електронний пристрій"></div>
+          <div class="product-info"><small>ЕЛЕКТРОНІКА</small><h3>Автомобільний зарядний пристрій</h3><div class="rating">★★★★☆ <span>(11 відгуків)</span></div><div class="product-bottom"><b>549 ₴</b><button onclick="addToCart('Автомобільний зарядний пристрій',549)">＋</button></div></div>
+        </article>
+      </div>
+      <div class="empty-state" id="empty-state">Товарів не знайдено. Спробуй змінити пошук.</div>
+    </section>
+
+    <section class="promo" id="about">
+      <div class="promo-image"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85" alt="Автомобіль на дорозі"></div>
+      <div class="promo-copy"><div class="eyebrow"><span></span> AUTO КУЛЬТУРА</div><h2>Дорога — це більше,<br>ніж просто <em>маршрут.</em></h2><p>AutoDrive допомагає підготувати автомобіль до будь-якої подорожі. Обирай потрібне, а про зручність подбаємо ми.</p><a href="#catalog" class="text-link">Обрати товари <b>↗</b></a></div>
+    </section>
+
+    <section class="newsletter" id="contacts"><div><div class="eyebrow"><span></span> БУДЬ НА ЗВ’ЯЗКУ</div><h2>Є питання? Ми <em>допоможемо.</em></h2><p>Напиши нам — підкажемо з вибором товарів.</p></div><a class="primary-btn" href="mailto:hello@autodrive.ua">hello@autodrive.ua <b>↗</b></a></section>
+  </main>
+
+  <footer><a class="logo" href="#"><span class="logo-mark">A</span> AUTO<span>DRIVE</span></a><p>© 2026 AutoDrive. Усі права захищені.</p><span>Створено для тих, хто любить дорогу.</span></footer>
+
+  <div class="toast" id="toast">Товар додано до кошика</div>
+  <aside class="cart-panel" id="cart-panel"><div class="cart-head"><h3>Твій кошик</h3><button onclick="toggleCart()">✕</button></div><div id="cart-items" class="cart-items"><p>Кошик поки порожній.</p></div><div class="cart-total"><span>Разом</span><b id="cart-total">0 ₴</b></div><button class="checkout" onclick="alert('Дякуємо! Це демонстраційний макет магазину.')">Оформити замовлення</button></aside>
+  <div class="overlay" id="overlay" onclick="toggleCart()"></div>
+  <script src="script.js"></script>
+</body>
+</html>
